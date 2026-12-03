@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/","destination":"https://doom-server.tail61d13c.ts.net/py/"},{"source":"/:path*","destination":"https://doom-server.tail61d13c.ts.net/py/:path*"}]}
